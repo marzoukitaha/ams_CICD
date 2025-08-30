@@ -16,7 +16,7 @@ pipeline {
         }
         stage('Création image Docker') {
             steps {
-                sh 'docker build -t mezghich_ams_2024 .'
+                sh 'docker build -t taha_ams_2024 .'
             }
         }
         stage('tag and push image to dockerhub') {
